@@ -27,3 +27,12 @@ MIT License
 Copyright (c) 2025 Joseph Paul
 
 Permission is hereby granted, free of charge, to any person obtaining a copy...
+
+
+flask_app/
+│
+├── app.py                 # Main Flask application
+├── templates/             # (optional) For template version
+│     └── index.html
+└── chat_ai/
+      └── client.py        # get_response() & format_response()
