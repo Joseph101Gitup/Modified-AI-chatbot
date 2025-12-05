@@ -36,3 +36,4 @@ flask_app/
 │     └── index.html
 └── chat_ai/
       └── client.py        # get_response() & format_response()
+insert yourown OpenAI(api_key in client = OpenAI(api_key="**********************") -- within client.py
